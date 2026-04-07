@@ -1,0 +1,222 @@
+[
+    {
+        "id": "ac99fd5e-e7c8-11ef-bbb3-001583121450",
+        "team1_id": 46,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "15/09/2025",
+        "match_time": "20:00",
+        "location": "The Oval",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd5f-e7c8-11ef-ba88-001583121450",
+        "team1_id": 39,
+        "team2_id": 32,
+        "status": "confirmed",
+        "match_date": "03/06/2025",
+        "match_time": "18:00",
+        "location": "The Oval",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd60-e7c8-11ef-bb22-001583121450",
+        "team1_id": 19,
+        "team2_id": 30,
+        "status": "confirmed",
+        "match_date": "17/04/2025",
+        "match_time": "18:00",
+        "location": "Windsor Park",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd61-e7c8-11ef-9f57-001583121450",
+        "team1_id": 19,
+        "team2_id": 3,
+        "status": "confirmed",
+        "match_date": "18/01/2026",
+        "match_time": "19:00",
+        "location": "Belfast Stadium",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd62-e7c8-11ef-bc13-001583121450",
+        "team1_id": 16,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "08/11/2025",
+        "match_time": "14:00",
+        "location": "Belfast Stadium",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd63-e7c8-11ef-9d7b-001583121450",
+        "team1_id": 31,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "23/06/2025",
+        "match_time": "18:00",
+        "location": "The Oval",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd64-e7c8-11ef-9918-001583121450",
+        "team1_id": 13,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "05/12/2025",
+        "match_time": "18:00",
+        "location": "Coleraine Showgrounds",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd65-e7c8-11ef-8fa9-001583121450",
+        "team1_id": 16,
+        "team2_id": 43,
+        "status": "confirmed",
+        "match_date": "31/01/2026",
+        "match_time": "15:00",
+        "location": "Belfast Stadium",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd66-e7c8-11ef-b319-001583121450",
+        "team1_id": 9,
+        "team2_id": 7,
+        "status": "confirmed",
+        "match_date": "31/03/2025",
+        "match_time": "11:00",
+        "location": "Windsor Park",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd67-e7c8-11ef-a27e-001583121450",
+        "team1_id": 48,
+        "team2_id": 42,
+        "status": "confirmed",
+        "match_date": "21/06/2025",
+        "match_time": "11:00",
+        "location": "Coleraine Showgrounds",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd68-e7c8-11ef-b6f4-001583121450",
+        "team1_id": 31,
+        "team2_id": 1,
+        "status": "confirmed",
+        "match_date": "10/11/2025",
+        "match_time": "12:00",
+        "location": "Windsor Park",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd69-e7c8-11ef-a49d-001583121450",
+        "team1_id": 27,
+        "team2_id": 30,
+        "status": "confirmed",
+        "match_date": "03/09/2025",
+        "match_time": "13:00",
+        "location": "The Oval",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd6a-e7c8-11ef-a40b-001583121450",
+        "team1_id": 5,
+        "team2_id": 34,
+        "status": "confirmed",
+        "match_date": "27/08/2025",
+        "match_time": "13:00",
+        "location": "Belfast Stadium",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd6b-e7c8-11ef-a427-001583121450",
+        "team1_id": 46,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "31/07/2025",
+        "match_time": "15:00",
+        "location": "Cliftonville Ground",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd6c-e7c8-11ef-afcd-001583121450",
+        "team1_id": 7,
+        "team2_id": 36,
+        "status": "confirmed",
+        "match_date": "15/05/2025",
+        "match_time": "20:00",
+        "location": "Coleraine Showgrounds",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd6d-e7c8-11ef-acba-001583121450",
+        "team1_id": 20,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "05/02/2026",
+        "match_time": "16:00",
+        "location": "Cliftonville Ground",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd6e-e7c8-11ef-9531-001583121450",
+        "team1_id": 42,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "20/06/2025",
+        "match_time": "16:00",
+        "location": "Belfast Stadium",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd6f-e7c8-11ef-aad7-001583121450",
+        "team1_id": 21,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "01/04/2025",
+        "match_time": "17:00",
+        "location": "Belfast Stadium",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd70-e7c8-11ef-a668-001583121450",
+        "team1_id": 3,
+        "team2_id": 42,
+        "status": "confirmed",
+        "match_date": "16/11/2025",
+        "match_time": "16:00",
+        "location": "Coleraine Showgrounds",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    },
+    {
+        "id": "ac99fd71-e7c8-11ef-979a-001583121450",
+        "team1_id": 28,
+        "team2_id": null,
+        "status": "open",
+        "match_date": "24/07/2025",
+        "match_time": "16:00",
+        "location": "Coleraine Showgrounds",
+        "created_at": "2025-02-10T16:04:14.702319",
+        "updated_at": "2025-02-10T16:04:14.702319"
+    }
+]
